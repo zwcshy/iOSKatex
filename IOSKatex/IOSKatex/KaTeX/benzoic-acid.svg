@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 90" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round">
+  <polygon points="45,8 81,28 81,62 45,82 9,62 9,28"/>
+  <circle cx="45" cy="45" r="14" stroke-width="1.5"/>
+  <line x1="81" y1="45" x2="98" y2="45"/>
+  <text x="100" y="50" font-family="Arial, sans-serif" font-size="15" fill="#111" stroke="none">COOH</text>
+</svg>
